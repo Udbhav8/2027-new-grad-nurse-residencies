@@ -4,7 +4,7 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 
 | Open residencies | States covered | Last updated |
 |---|---|---|
-| **1,523** | **47** | **2026-12-13** |
+| **1,523** | **47** | **2026-12-14** |
 
 > Data: [EveryNurseJob](https://everynursejob.com/), which indexes US nursing jobs from employers' own careers sites. This README shows the 250 newest openings in the top 10 hiring states. Search all 1,523 on the [EveryNurseJob nurse residency page](https://everynursejob.com/nurse-residency-programs/).
 
@@ -22,11 +22,9 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
-| Kennestone Hospital | Wellstar Kennestone Nurse (RN) Residency Program \| Acute Care Virtual Interview Event \| December 17 | GA | Med Surg, Oncology, Dialysis | — | [Apply / Details](https://everynursejob.com/job/9050116-wellstar-kennestone-nurse-rn-residency-program-acute-care-virtual-interv/) |
+| Lawrenceville, GA | Spring 2027 GI Lab RN Residency Program | Lawrenceville, GA | Other | — | [Apply / Details](https://everynursejob.com/job/8163757-spring-2027-gi-lab-rn-residency-program-lawrenceville-ga/) |
 | Northside Hospital | Spring 2027 GI Lab RN Residency Program | Cumming, GA | Other | — | [Apply / Details](https://everynursejob.com/job/8163758-spring-2027-gi-lab-rn-residency-program-cumming-ga/) |
 | Wellstar Health System | Wellstar Kennestone Nurse (RN) Residency Program \| Acute Care Virtual Interview Event \| December 17 | Marietta, GA | — | — | [Apply / Details](https://everynursejob.com/job/8109035-wellstar-kennestone-nurse-rn-residency-program-acute-care-virtual-interv/) |
-| Lawrenceville, GA | Spring 2027 GI Lab RN Residency Program | Lawrenceville, GA | Other | — | [Apply / Details](https://everynursejob.com/job/8163757-spring-2027-gi-lab-rn-residency-program-lawrenceville-ga/) |
-| — | RN New Graduate Nurse Residency Program / Metro-Atlanta Winter/Spring 2027) | GA | Education | — | [Apply / Details](https://everynursejob.com/job/9049775-rn-new-graduate-nurse-residency-program-metro-atlanta-winter-spring-2027/) |
 | — | RN Residency Summer 2027 - Piedmont Atlanta | GA | — | — | [Apply / Details](https://everynursejob.com/job/855230-rn-residency-summer-2027-piedmont-atlanta-ga/) |
 | — | RN Residency Summer 2027 - Piedmont Eastside | GA | — | — | [Apply / Details](https://everynursejob.com/job/855220-rn-residency-summer-2027-piedmont-eastside-ga/) |
 | — | RN Residency Summer 2027- Piedmont Henry | GA | — | — | [Apply / Details](https://everynursejob.com/job/855219-rn-residency-summer-2027-piedmont-henry-ga/) |
@@ -47,6 +45,8 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | Fresenius Medical Care AG | New Graduate Nurse | Dallas, GA | Dialysis | — | [Apply / Details](https://everynursejob.com/job/48742-new-graduate-nurse-dallas-ga/) |
 | Atlanta, GA | Nurse Residency Program, May 2027 New Grad RNs | Atlanta, GA | Peds | — | [Apply / Details](https://everynursejob.com/job/6327508-nurse-residency-program-may-2027-new-grad-rns-atlanta-ga/) |
 | Upson Regional Medical Center | RN Nurse Resident - January 2027 Residency | Thomaston, GA | Med Surg, Psych | — | [Apply / Details](https://everynursejob.com/job/2681481-rn-nurse-resident-january-2027-residency-thomaston-ga/) |
+| Southeast Georgia Health System | Nurse Resident, Summer 2027 Cohort, Full Time, Brunswick and Camden : Anticipated Start Dates: 7/12/27 and 7/28/27 | Brunswick, GA | — | — | [Apply / Details](https://everynursejob.com/job/608227-nurse-resident-summer-2027-cohort-full-time-brunswick-and-camden-anticip/) |
+| Southeast Georgia Health System | Nurse Resident, Winter 2026 Cohort, Full Time, Brunswick and Camden | Brunswick, GA | — | — | [Apply / Details](https://everynursejob.com/job/608275-nurse-resident-winter-2026-cohort-full-time-brunswick-and-camden-ga/) |
 
 [See all 197 Georgia residencies →](https://everynursejob.com/nurse-residency-programs/georgia/)
 
@@ -182,14 +182,11 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
-| MO-SSM Health Saint Louis University Hospital | Graduate Nurse Opportunities | MO | — | — | [Apply / Details](https://everynursejob.com/job/9072653-graduate-nurse-opportunities-mo/) |
 | Mercy | RN or Graduate Nurse Resident - OR (FT, Days) | MO | Or | — | [Apply / Details](https://everynursejob.com/job/650845-rn-or-graduate-nurse-resident-or-ft-days-mo/) |
 | St. Luke's Hospital | Graduate Nurse Residency - GN - Renal & GU | Chesterfield, MO | Other | — | [Apply / Details](https://everynursejob.com/job/569310-graduate-nurse-residency-gn-renal-and-gu-chesterfield-mo/) |
 | St. Luke's Hospital | Graduate Nurse Residency - GN - Oncology Medicine | Chesterfield, MO | Oncology | — | [Apply / Details](https://everynursejob.com/job/569309-graduate-nurse-residency-gn-oncology-medicine-chesterfield-mo/) |
 | Mercy | RN/GN - Surgical Progressive Care-CVICU Career Path - Critical Care Residency | MO | Icu, Step Down | — | [Apply / Details](https://everynursejob.com/job/651005-rn-gn-surgical-progressive-care-cvicu-career-path-critical-care-residenc/) |
-| MO-SSM Health Saint Louis University Hospital | Graduate Nurse - Vascular, Ear, Nose, and Throat | MO | Other | — | [Apply / Details](https://everynursejob.com/job/9072888-graduate-nurse-vascular-ear-nose-and-throat-mo/) |
 | SSM Health | Graduate Nurse - Medical Surgical | Saint Louis, MO | Med Surg | — | [Apply / Details](https://everynursejob.com/job/570999-graduate-nurse-medical-surgical-saint-louis-mo/) |
-| MO-SSM Health Saint Louis University Hospital | Graduate Nurse - Stepdown | MO | Step Down | — | [Apply / Details](https://everynursejob.com/job/9072886-graduate-nurse-stepdown-mo/) |
 | Mercy | RN or Graduate Nurse Resident - Neuro (PT, Nights) | MO | Other | — | [Apply / Details](https://everynursejob.com/job/651126-rn-or-graduate-nurse-resident-neuro-pt-nights-mo/) |
 | Mercy | RN or Graduate Nurse Resident - Neuro (FT, Days) | MO | Other | — | [Apply / Details](https://everynursejob.com/job/651125-rn-or-graduate-nurse-resident-neuro-ft-days-mo/) |
 | SSM Health | Graduate Nurse - Stepdown | Saint Louis, MO | Step Down | — | [Apply / Details](https://everynursejob.com/job/570925-graduate-nurse-stepdown-saint-louis-mo/) |
@@ -207,6 +204,9 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | Mercy | Mercy Mother Baby June 2027 RN Residency | MO | Postpartum | — | [Apply / Details](https://everynursejob.com/job/651801-mercy-mother-baby-june-2027-rn-residency/) |
 | Mercy | Mercy Peds/PICU June 2027 RN Residency | MO | Picu, Peds | — | [Apply / Details](https://everynursejob.com/job/651793-mercy-peds-picu-june-2027-rn-residency-mo/) |
 | Saint Luke's Health System | Registered Nurse Residency Program- Spring 2027 Graduates | MO | — | — | [Apply / Details](https://everynursejob.com/job/675521-registered-nurse-residency-program-spring-2027-graduates-mo/) |
+| Mercy | Mercy St. Louis NICU March 2027 Residency | MO | Nicu | — | [Apply / Details](https://everynursejob.com/job/651991-mercy-st-louis-nicu-march-2027-residency-mo/) |
+| St. Luke's Hospital | Graduate Nurse Residency 2027 | Chesterfield, MO | — | — | [Apply / Details](https://everynursejob.com/job/569448-graduate-nurse-residency-2027-chesterfield-mo/) |
+| Mercy | Labor and Delivery Nurse Residency \| Jan/Feb 2027 | MO | L And D | — | [Apply / Details](https://everynursejob.com/job/652033-labor-and-delivery-nurse-residency-jan-feb-2027-mo/) |
 
 [See all 83 Missouri residencies →](https://everynursejob.com/nurse-residency-programs/missouri/)
 

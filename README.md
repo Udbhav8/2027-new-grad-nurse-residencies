@@ -4,9 +4,9 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 
 | Open residencies | States covered | Last updated |
 |---|---|---|
-| **1,510** | **47** | **2026-12-16** |
+| **1,502** | **47** | **2026-12-17** |
 
-> Data: [EveryNurseJob](https://everynursejob.com/), which indexes US nursing jobs from employers' own careers sites. This README shows the 250 newest openings in the top 10 hiring states. Search all 1,510 on the [EveryNurseJob nurse residency page](https://everynursejob.com/nurse-residency-programs/).
+> Data: [EveryNurseJob](https://everynursejob.com/), which indexes US nursing jobs from employers' own careers sites. This README shows the 250 newest openings in the top 10 hiring states. Search all 1,502 on the [EveryNurseJob nurse residency page](https://everynursejob.com/nurse-residency-programs/).
 
 ## Contents
 
@@ -50,10 +50,13 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 
 [See all 196 Georgia residencies →](https://everynursejob.com/?job_type=internship_residency&state=GA)
 
-### [Ohio](https://everynursejob.com/?job_type=internship_residency&state=OH) — 151 open
+### [Ohio](https://everynursejob.com/?job_type=internship_residency&state=OH) — 153 open
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
+| Cleveland Clinic | New Grad RN Resident – Heart & Lung Transplant Critical Care | Cleveland, OH | Step Down | — | [Apply / Details](https://everynursejob.com/job/40369455-new-grad-rn-resident-heart-and-lung-transplant-critical-care-cleveland-o/) |
+| Mercy Health | New Grad Registered Nurse (RN) - Med-Surg - St. Charles Hospital | Oregon, OH | Med Surg | — | [Apply / Details](https://everynursejob.com/job/40362049-new-grad-registered-nurse-rn-med-surg-st-charles-hospital-oregon-oh/) |
+| Cleveland Clinic | New Grad RN Resident - Cardiovascular Medicine Stepdown Unit | Cleveland, OH | Step Down | — | [Apply / Details](https://everynursejob.com/job/40369445-new-grad-rn-resident-cardiovascular-medicine-stepdown-unit-cleveland-oh/) |
 | Cleveland Clinic | New Grad RN Resident - Med/Surg | OH | Med Surg | — | [Apply / Details](https://everynursejob.com/job/39526158-new-grad-rn-resident-med-surg-oh/) |
 | Mercy Health | Registered Nurse (RN) New Grad - Med-Surg Oncology - St. Rita's Medical Center | Lima, OH | Med Surg, Oncology | — | [Apply / Details](https://everynursejob.com/job/39824110-registered-nurse-rn-new-grad-med-surg-oncology-st-rita-s-medical-center/) |
 | Cleveland Clinic | New Grad RN Resident - Cardiac Short Stay/PACU/CARU | Cleveland, OH | Med Surg, Step Down, Pacu | — | [Apply / Details](https://everynursejob.com/job/39515167-new-grad-rn-resident-cardiac-short-stay-pacu-caru-cleveland-oh/) |
@@ -76,13 +79,10 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | Cleveland Clinic | New Grad RN Resident – Emergency Department (ED) | OH | Ed | — | [Apply / Details](https://everynursejob.com/job/6372962-new-grad-rn-resident-emergency-department-ed-oh/) |
 | The Christ Hospital Health Network | Registered Nurse - Main Emergency Dept - Full Time - Days | Cincinnati, OH | Ed | — | [Apply / Details](https://everynursejob.com/job/6170953-registered-nurse-main-emergency-dept-full-time-days-cincinnati-oh/) |
 | Cleveland Clinic | New Grad RN Resident - Cardiac ICU | OH | Icu | — | [Apply / Details](https://everynursejob.com/job/5864085-new-grad-rn-resident-cardiac-icu-oh/) |
-| Cleveland Clinic | New Grad RN Resident - Med/Surg & Post-Op Surgery | OH | Med Surg | — | [Apply / Details](https://everynursejob.com/job/5864083-new-grad-rn-resident-med-surg-and-post-op-surgery-oh/) |
-| Cleveland Clinic | New Grad RN Resident - Cardiovascular Stepdown | Cleveland, OH | Telemetry, Step Down | — | [Apply / Details](https://everynursejob.com/job/3678933-new-grad-rn-resident-cardiovascular-stepdown-cleveland-oh/) |
-| Cleveland Clinic | New Grad RN Resident - Gastroenterology/Hepatology | Cleveland, OH | Other | — | [Apply / Details](https://everynursejob.com/job/3678938-new-grad-rn-resident-gastroenterology-hepatology-cleveland-oh/) |
 
-[See all 151 Ohio residencies →](https://everynursejob.com/?job_type=internship_residency&state=OH)
+[See all 153 Ohio residencies →](https://everynursejob.com/?job_type=internship_residency&state=OH)
 
-### [North Carolina](https://everynursejob.com/?job_type=internship_residency&state=NC) — 91 open
+### [North Carolina](https://everynursejob.com/?job_type=internship_residency&state=NC) — 89 open
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
@@ -112,7 +112,7 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | Paris Regional Health | Registered Nurse (RN) New Grad Medical Surgical | Hickory, NC | Med Surg | — | [Apply / Details](https://everynursejob.com/job/63203-registered-nurse-rn-new-grad-medical-surgical-hickory-nc/) |
 | WakeMed Health & Hospitals | Registered Nurse (RN) Resident, Medical-Surgical | Raleigh, NC | Med Surg | — | [Apply / Details](https://everynursejob.com/job/578559-registered-nurse-rn-resident-medical-surgical-raleigh-nc/) |
 
-[See all 91 North Carolina residencies →](https://everynursejob.com/?job_type=internship_residency&state=NC)
+[See all 89 North Carolina residencies →](https://everynursejob.com/?job_type=internship_residency&state=NC)
 
 ### [Florida](https://everynursejob.com/?job_type=internship_residency&state=FL) — 88 open
 
@@ -120,13 +120,13 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 |---|---|---|---|---|---|
 | BayCare | Critical Care Internship Program (CCIP) \| New RNs \| Pinellas County | FL | Icu | — | [Apply / Details](https://everynursejob.com/job/39520252-critical-care-internship-program-ccip-new-rns-pinellas-county-fl/) |
 | H Lee Moffitt Cancer Center & Research Institute I | NURSE RESIDENT RN I | Tampa, FL | Or, Oncology | $38.45–$57.65/hr | [Apply / Details](https://everynursejob.com/job/39666212-nurse-resident-rn-i-tampa-fl/) |
+| Orlando Health | Nurse Resident, Acute Care - Trauma Med/Surg - Nights - Bayfront Hospital | St. Petersburg, FL | Med Surg | — | [Apply / Details](https://everynursejob.com/job/39875682-nurse-resident-acute-care-trauma-med-surg-nights-bayfront-hospital-st-pe/) |
 | Orlando Health | Nurse Resident, Trauma Step Down (Nights) | Orlando, FL | Step Down | — | [Apply / Details](https://everynursejob.com/job/39581633-nurse-resident-trauma-step-down-nights-orlando-fl/) |
 | Ascension | Registered Nurse Resident | Miramar Beach, FL | Med Surg | $35.97–$50.77/hr | [Apply / Details](https://everynursejob.com/job/39079645-registered-nurse-resident-miramar-beach-fl/) |
 | Orlando Health | Nurse Resident- Variable-FT PCU- Nights | Ocoee, FL | Step Down | — | [Apply / Details](https://everynursejob.com/job/38693499-nurse-resident-variable-ft-pcu-nights-ocoee-fl/) |
 | Ascension | Registered Nurse Resident OB High Risk | Pensacola, FL | L And D | $34.07–$48.10/hr | [Apply / Details](https://everynursejob.com/job/39043807-registered-nurse-resident-ob-high-risk-pensacola-fl/) |
 | Orlando Health | Nurse Resident - Surgical PCU - ORMC - Night Shift | Orlando, FL | Step Down | — | [Apply / Details](https://everynursejob.com/job/37118834-nurse-resident-surgical-pcu-ormc-night-shift-orlando-fl/) |
 | Orlando Health | Nurse Resident, Full-Time/Nightshift (Vascular Step-Down) | Orlando, FL | Step Down | — | [Apply / Details](https://everynursejob.com/job/36716385-nurse-resident-full-time-nightshift-vascular-step-down-orlando-fl/) |
-| Orlando Health | Nurse Resident, Full-Time/Dayshift (Cardiac PCU) | Orlando, FL | Step Down | — | [Apply / Details](https://everynursejob.com/job/36716371-nurse-resident-full-time-dayshift-cardiac-pcu-orlando-fl/) |
 | Orlando Health | Nurse Resident, Full-Time/Nightshift (Cardiac PCU) | Orlando, FL | Step Down | — | [Apply / Details](https://everynursejob.com/job/36716344-nurse-resident-full-time-nightshift-cardiac-pcu-orlando-fl/) |
 | AdventHealth Lake Nona | Registered Nurse RN Intern Operating Room | FL | Or | $31.85–$52.76/hr | [Apply / Details](https://everynursejob.com/job/9068586-registered-nurse-rn-intern-operating-room-fl/) |
 | Memorial Regional Hospital | RN Fellowship Spring Cohort - CVICU - Full Time - MRH | FL | Icu, Education | — | [Apply / Details](https://everynursejob.com/job/9042330-rn-fellowship-spring-cohort-cvicu-full-time-mrh-fl/) |
@@ -146,7 +146,7 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 
 [See all 88 Florida residencies →](https://everynursejob.com/?job_type=internship_residency&state=FL)
 
-### [Virginia](https://everynursejob.com/?job_type=internship_residency&state=VA) — 86 open
+### [Virginia](https://everynursejob.com/?job_type=internship_residency&state=VA) — 88 open
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
@@ -176,9 +176,9 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | Danville, VA | RN New Grad/Nurse Residency | Danville, VA | — | $31.49–$34/hr | [Apply / Details](https://everynursejob.com/job/64623-rn-new-grad-nurse-residency-danville-va/) |
 | Mercy Health | New to Practice Registered Nurse (RN) - ACE Program - Memorial Regional Medical Center | Mechanicsville, VA | — | $30.51–$48.80/hr | [Apply / Details](https://everynursejob.com/job/485803-new-to-practice-registered-nurse-rn-ace-program-memorial-regional-medica/) |
 
-[See all 86 Virginia residencies →](https://everynursejob.com/?job_type=internship_residency&state=VA)
+[See all 88 Virginia residencies →](https://everynursejob.com/?job_type=internship_residency&state=VA)
 
-### [Missouri](https://everynursejob.com/?job_type=internship_residency&state=MO) — 80 open
+### [Missouri](https://everynursejob.com/?job_type=internship_residency&state=MO) — 79 open
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
@@ -208,13 +208,12 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | Mercy | Mercy St. Louis NICU March 2027 Residency | MO | Nicu | — | [Apply / Details](https://everynursejob.com/job/651991-mercy-st-louis-nicu-march-2027-residency-mo/) |
 | St. Luke's Hospital | Graduate Nurse Residency 2027 | Chesterfield, MO | — | — | [Apply / Details](https://everynursejob.com/job/569448-graduate-nurse-residency-2027-chesterfield-mo/) |
 
-[See all 80 Missouri residencies →](https://everynursejob.com/?job_type=internship_residency&state=MO)
+[See all 79 Missouri residencies →](https://everynursejob.com/?job_type=internship_residency&state=MO)
 
-### [Mississippi](https://everynursejob.com/?job_type=internship_residency&state=MS) — 62 open
+### [Mississippi](https://everynursejob.com/?job_type=internship_residency&state=MS) — 58 open
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
-| Memorial Hospital Enterprise | RN Intern - RN Interns/Externs - Variable - MFT | Gulfport, MS | — | — | [Apply / Details](https://everynursejob.com/job/39060096-rn-intern-rn-interns-externs-variable-mft-gulfport-ms/) |
 | Memorial Hospital Enterprise | RN Intern - RN Interns/Externs - Variable - MFT | Gulfport, MS | — | — | [Apply / Details](https://everynursejob.com/job/39060094-rn-intern-rn-interns-externs-variable-mft-gulfport-ms/) |
 | Memorial Hospital Enterprise | RN Intern - RN Interns/Externs - Variable - MFT | Gulfport, MS | — | — | [Apply / Details](https://everynursejob.com/job/39060093-rn-intern-rn-interns-externs-variable-mft-gulfport-ms/) |
 | Baptist Memorial Health Care | Intern-Nurse II- Med/Surg- 8T | Southaven, MS | Med Surg | — | [Apply / Details](https://everynursejob.com/job/2512143-intern-nurse-ii-med-surg-8t-southaven-ms/) |
@@ -226,11 +225,8 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | North Mississippi Health Services | Graduate RN | Tupelo, MS | Ed | $28.42–$35.53/hr | [Apply / Details](https://everynursejob.com/job/674484-graduate-rn-tupelo-ms/) |
 | North Mississippi Health Services | Graduate RN | Tupelo, MS | Ed | $28.42–$35.53/hr | [Apply / Details](https://everynursejob.com/job/674483-graduate-rn-tupelo-ms/) |
 | North Mississippi Health Services | Grad Registered Nurse | Tupelo, MS | Icu | $28.42–$35.53/hr | [Apply / Details](https://everynursejob.com/job/674475-grad-registered-nurse-tupelo-ms/) |
-| Memorial Hospital Enterprise | Nurse Resident - RN Interns/Externs - Variable - MFT | Gulfport, MS | — | — | [Apply / Details](https://everynursejob.com/job/469981-nurse-resident-rn-interns-externs-variable-mft-gulfport-ms/) |
-| University of Mississippi Medical Center | December Nurse Graduate - Adult Acute Care - Neurology/Neurosurgery - 4 South | Jackson, MS | Other | — | [Apply / Details](https://everynursejob.com/job/664182-december-nurse-graduate-adult-acute-care-neurology-neurosurgery-4-south/) |
 | Memorial Hospital Enterprise | Nurse Intern - RN Interns/Externs - Variable - MFT | Gulfport, MS | — | — | [Apply / Details](https://everynursejob.com/job/469977-nurse-intern-rn-interns-externs-variable-mft-gulfport-ms/) |
-| Memorial Hospital Enterprise | Nurse Intern - RN Interns/Externs - Variable - MFT | Gulfport, MS | — | — | [Apply / Details](https://everynursejob.com/job/469975-nurse-intern-rn-interns-externs-variable-mft-gulfport-ms/) |
-| Memorial Hospital Enterprise | Nurse Intern - RN Interns/Externs - Variable - MFT | Gulfport, MS | — | — | [Apply / Details](https://everynursejob.com/job/469971-nurse-intern-rn-interns-externs-variable-mft-gulfport-ms/) |
+| University of Mississippi Medical Center | December Nurse Graduate - Adult Acute Care - Neurology/Neurosurgery - 4 South | Jackson, MS | Other | — | [Apply / Details](https://everynursejob.com/job/664182-december-nurse-graduate-adult-acute-care-neurology-neurosurgery-4-south/) |
 | Community Health Systems | RN Graduate-Emergency Room | Vicksburg, MS | Ed | — | [Apply / Details](https://everynursejob.com/job/20200-rn-graduate-emergency-room-vicksburg-ms/) |
 | University of Mississippi Medical Center | December Nurse Graduate - Adult Acute Care - MedSurg - 7 South | Jackson, MS | Med Surg | — | [Apply / Details](https://everynursejob.com/job/664088-december-nurse-graduate-adult-acute-care-medsurg-7-south-jackson-ms/) |
 | Community Health Systems | Graduate Nurse Med/Surg Night | Natchez, MS | Med Surg | — | [Apply / Details](https://everynursejob.com/job/20323-graduate-nurse-med-surg-night-natchez-ms/) |
@@ -239,8 +235,12 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | FMOL Health | * Nurse Resident February 2027*-Med Surg Oncology (Nights) | Jackson, MS | Med Surg, Oncology | — | [Apply / Details](https://everynursejob.com/job/616221-nurse-resident-february-2027-med-surg-oncology-nights-jackson-ms/) |
 | Fresenius Medical Care AG | New Graduate Registered Nurse - RN | Meridian, MS | Dialysis | — | [Apply / Details](https://everynursejob.com/job/49918-new-graduate-registered-nurse-rn-meridian-ms/) |
 | FMOL Health | *Nurse Resident February 2027* Registered Nurse 1-Med Surg Oncology (Days) | Jackson, MS | Med Surg, Oncology | — | [Apply / Details](https://everynursejob.com/job/616278-nurse-resident-february-2027-registered-nurse-1-med-surg-oncology-days-j/) |
+| Community Health Systems | RN Graduate-Med Surg | Vicksburg, MS | Med Surg | — | [Apply / Details](https://everynursejob.com/job/21121-rn-graduate-med-surg-vicksburg-ms/) |
+| North Mississippi Health Services | GRADUATE REGISTERED NURSE | Tupelo, MS | Other | $28.42–$35.53/hr | [Apply / Details](https://everynursejob.com/job/674727-graduate-registered-nurse-tupelo-ms/) |
+| North Mississippi Health Services | GRADUATE REGISTERED NURSE | Tupelo, MS | Icu | $28.42–$42.63/hr | [Apply / Details](https://everynursejob.com/job/674767-graduate-registered-nurse-tupelo-ms/) |
+| North Mississippi Health Services | GRADUATE REGISTERED NURSE | Tupelo, MS | Med Surg, Step Down | $28.42–$42.63/hr | [Apply / Details](https://everynursejob.com/job/674779-graduate-registered-nurse-tupelo-ms/) |
 
-[See all 62 Mississippi residencies →](https://everynursejob.com/?job_type=internship_residency&state=MS)
+[See all 58 Mississippi residencies →](https://everynursejob.com/?job_type=internship_residency&state=MS)
 
 ### [Connecticut](https://everynursejob.com/?job_type=internship_residency&state=CT) — 54 open
 
@@ -274,7 +274,7 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 
 [See all 54 Connecticut residencies →](https://everynursejob.com/?job_type=internship_residency&state=CT)
 
-### [Texas](https://everynursejob.com/?job_type=internship_residency&state=TX) — 52 open
+### [Texas](https://everynursejob.com/?job_type=internship_residency&state=TX) — 50 open
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
@@ -286,7 +286,6 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | Baylor Scott & White Health | Testing GN JSQ Map | Dallas, TX | — | — | [Apply / Details](https://everynursejob.com/job/8023191-testing-gn-jsq-map-dallas-tx/) |
 | Ascension | New Grad Registered Nurse Residency Urology Stroke | Waco, TX | Other | $37.86–$53.44/hr | [Apply / Details](https://everynursejob.com/job/3832504-new-grad-registered-nurse-residency-urology-stroke-waco-tx/) |
 | AdventHealth | Texas Health Mansfield Nurse Residency Spring 2027 | Mansfield, TX | — | $33.61–$62.53/hr | [Apply / Details](https://everynursejob.com/job/97338-texas-health-mansfield-nurse-residency-spring-2027-tx/) |
-| Houston Methodist | Registered Nurse (RN) RN II Periop. Servs Transitional Residency Program -PACU | TX | Pacu, Ambulatory Clinic | — | [Apply / Details](https://everynursejob.com/job/67129-registered-nurse-rn-rn-ii-periop-servs-transitional-residency-program-pa/) |
 | Ascension | New Grad Registered Nurse Residency Renal | Waco, TX | — | $37.86–$53.44/hr | [Apply / Details](https://everynursejob.com/job/12789-new-grad-registered-nurse-residency-renal-waco-tx/) |
 | Ascension | New Grad Registered Nurse Residency Urology Stroke | Waco, TX | Med Surg | $37.86–$53.44/hr | [Apply / Details](https://everynursejob.com/job/12790-new-grad-registered-nurse-residency-urology-stroke-waco-tx/) |
 | Citizens Medical Center | Nurse Resident/Graduate Nurse | Victoria, TX | — | — | [Apply / Details](https://everynursejob.com/job/2267380-nurse-resident-graduate-nurse-victoria-tx/) |
@@ -303,44 +302,45 @@ A live list of open **new graduate RN residency, nurse fellowship and transition
 | Texas Huguley Mem Medical Cntr | Fort Worth, TX Heritage Nurse Residency FALL | Fort Worth, TX | — | $33.61–$62.53/hr | [Apply / Details](https://everynursejob.com/job/97452-fort-worth-tx-heritage-nurse-residency-fall/) |
 | UTMB Health | Nurse Clinician I, Outpatient (Bilingual) - Ob/Gyn Beaumont | Beaumont, TX | L And D, Ambulatory Clinic | — | [Apply / Details](https://everynursejob.com/job/9909427-nurse-clinician-i-outpatient-bilingual-ob-gyn-beaumont-tx/) |
 | UTMB Health | Nurse Clinician I, Outpatient - John Sealy Behavioral Health | Galveston, TX | Psych, Ambulatory Clinic | — | [Apply / Details](https://everynursejob.com/job/9909240-nurse-clinician-i-outpatient-john-sealy-behavioral-health-galveston-tx/) |
+| OakBend Medical Center | Graduate Nurse Intern, RN - Full Time (Program start February 2027) | Richmond, TX | — | — | [Apply / Details](https://everynursejob.com/job/3259-graduate-nurse-intern-rn-full-time-program-start-february-2027-richmond/) |
 
-[See all 52 Texas residencies →](https://everynursejob.com/?job_type=internship_residency&state=TX)
+[See all 50 Texas residencies →](https://everynursejob.com/?job_type=internship_residency&state=TX)
 
-### [California](https://everynursejob.com/?job_type=internship_residency&state=CA) — 48 open
+### [New York](https://everynursejob.com/?job_type=internship_residency&state=NY) — 49 open
 
 | Employer | Role | Location | Specialty | Listed Pay | Apply / Details |
 |---|---|---|---|---|---|
-| Petaluma, CA | RN Resident - 7821 PV Multiple Specialties - Feb 2027 | Petaluma, CA | Icu, Ed, Med Surg | $65.83/hr | [Apply / Details](https://everynursejob.com/job/37422830-rn-resident-7821-pv-multiple-specialties-feb-2027-petaluma-ca/) |
-| Covenant Health | RN Resident - 7017 PLCMSP Multiple Specialties - Feb 2027 | San Pedro, CA | Icu, Ed, Med Surg, Telemetry, Step Down, Or, Ltc Snf, Float Pool | $50.70–$75.20/hr | [Apply / Details](https://everynursejob.com/job/37422809-rn-resident-7017-plcmsp-multiple-specialties-feb-2027-san-pedro-ca/) |
-| Providence | RN Resident - 7006 PSJHC Multiple Specialties - Feb 2027 | Santa Monica, CA | Icu, Ed, Med Surg, Telemetry, L And D, Oncology, Float Pool | $52.24–$83.52/hr | [Apply / Details](https://everynursejob.com/job/38104312-rn-resident-7006-psjhc-multiple-specialties-feb-2027-santa-monica-ca/) |
-| Fullerton, CA | RN Resident - 7510 SJMC Multiple Specialties - Feb 2027 | Fullerton, CA | Ed, Med Surg, Telemetry, Step Down, Oncology, Rehab | $43.05–$65.87/hr | [Apply / Details](https://everynursejob.com/job/37422823-rn-resident-7510-sjmc-multiple-specialties-feb-2027-fullerton-ca/) |
-| Covenant Health | RN Resident - 7006 PSJHC Multiple Specialties - Feb 2027 | Santa Monica, CA | Icu, Ed, Med Surg, Telemetry, L And D, Oncology, Float Pool | $52.24–$83.52/hr | [Apply / Details](https://everynursejob.com/job/37422803-rn-resident-7006-psjhc-multiple-specialties-feb-2027-santa-monica-ca/) |
-| Providence | RN Resident - 7550 SMMC Multiple Specialties - Feb 2027 | Apple Valley, CA | Icu, Ed, Med Surg, Telemetry, Nicu, Pacu | $56.34–$85.55/hr | [Apply / Details](https://everynursejob.com/job/38104310-rn-resident-7550-smmc-multiple-specialties-feb-2027-apple-valley-ca/) |
-| Apple Valley, CA | RN Resident - 7550 SMMC Multiple Specialties - Feb 2027 | Apple Valley, CA | Icu, Ed, Med Surg, Telemetry, Nicu, Pacu | $56.34–$85.55/hr | [Apply / Details](https://everynursejob.com/job/37422821-rn-resident-7550-smmc-multiple-specialties-feb-2027-apple-valley-ca/) |
-| Covenant Health | RN Resident - 7004 PCSTMC Multiple Specialties - Feb 2027 | Tarzana, CA | Ed, Med Surg, Step Down, L And D, Nicu | $55.78–$84.38/hr | [Apply / Details](https://everynursejob.com/job/37422801-rn-resident-7004-pcstmc-multiple-specialties-feb-2027-tarzana-ca/) |
-| Providence | RN Resident - 7821 HH Med Surg - Feb 2027 | Healdsburg, CA | Med Surg | $62.70/hr | [Apply / Details](https://everynursejob.com/job/38104309-rn-resident-7821-hh-med-surg-feb-2027-healdsburg-ca/) |
-| Orange, CA | RN Resident - 7540 SJO Multiple Specialties - Feb 2027 | Orange, CA | Icu, Ed, Med Surg, Telemetry, Step Down, L And D, Postpartum, Oncology | $43.05–$65.87/hr | [Apply / Details](https://everynursejob.com/job/37422816-rn-resident-7540-sjo-multiple-specialties-feb-2027-orange-ca/) |
-| Providence | RN Resident - 7014 PLCMT Multiple Specialties - Feb 2027 | Torrance, CA | Icu, Ed, Med Surg, Telemetry, Step Down, L And D, Or, Oncology, Float Pool | $52.14–$53.21/hr | [Apply / Details](https://everynursejob.com/job/38104307-rn-resident-7014-plcmt-multiple-specialties-feb-2027-torrance-ca/) |
-| Healdsburg, CA | RN Resident - 7821 HH Med Surg - Feb 2027 | Healdsburg, CA | Med Surg | $62.70/hr | [Apply / Details](https://everynursejob.com/job/37422813-rn-resident-7821-hh-med-surg-feb-2027-healdsburg-ca/) |
-| Providence | RN Resident - 7820 SRMH Multiple Specialties - Feb 2027 | Santa Rosa, CA | Ed, Med Surg, Telemetry, Rehab | $68.68/hr | [Apply / Details](https://everynursejob.com/job/38104305-rn-resident-7820-srmh-multiple-specialties-feb-2027-santa-rosa-ca/) |
-| Santa Rosa, CA | RN Resident - 7820 SRMH Multiple Specialties - Feb 2027 | Santa Rosa, CA | Ed, Med Surg, Telemetry, Rehab | $68.68/hr | [Apply / Details](https://everynursejob.com/job/37422810-rn-resident-7820-srmh-multiple-specialties-feb-2027-santa-rosa-ca/) |
-| Providence | RN Resident - 7821 PV Multiple Specialties - Feb 2027 | Petaluma, CA | Icu, Ed, Med Surg | $65.83/hr | [Apply / Details](https://everynursejob.com/job/38104304-rn-resident-7821-pv-multiple-specialties-feb-2027-petaluma-ca/) |
-| Mission Hills, CA | RN Resident - 7003 PHCMC Multiple Specialties - Feb 2027 | Mission Hills, CA | Icu, Ed, Med Surg, Telemetry, Step Down, L And D, Postpartum, Oncology | $42.42–$64.91/hr | [Apply / Details](https://everynursejob.com/job/37422802-rn-resident-7003-phcmc-multiple-specialties-feb-2027-mission-hills-ca/) |
-| Providence | RN Resident - 7540 SJO Multiple Specialties - Feb 2027 | Orange, CA | Icu, Ed, Med Surg, Telemetry, Step Down, L And D, Postpartum, Oncology | $43.05–$65.87/hr | [Apply / Details](https://everynursejob.com/job/38104303-rn-resident-7540-sjo-multiple-specialties-feb-2027-orange-ca/) |
-| Burbank, CA | RN Resident - 7001 PSJMC Multiple Specialties - Feb 2027 | Burbank, CA | Icu, Ed, Med Surg, Telemetry, Postpartum, Nicu, Oncology, Float Pool | $57.80–$87.29/hr | [Apply / Details](https://everynursejob.com/job/37422800-rn-resident-7001-psjmc-multiple-specialties-feb-2027-burbank-ca/) |
-| Providence | RN Resident - 7003 PHCMC Multiple Specialties - Feb 2027 | Mission Hills, CA | Icu, Ed, Med Surg, Telemetry, Step Down, L And D, Postpartum, Oncology, Ltc Snf | $42.42–$64.91/hr | [Apply / Details](https://everynursejob.com/job/38104302-rn-resident-7003-phcmc-multiple-specialties-feb-2027-mission-hills-ca/) |
-| Torrance, CA | RN Resident - 7014 PLCMT Multiple Specialties - Feb 2027 | Torrance, CA | Icu, Ed, Med Surg, Telemetry, Step Down, L And D, Or, Oncology, Float Pool | $52.14–$53.21/hr | [Apply / Details](https://everynursejob.com/job/37422797-rn-resident-7014-plcmt-multiple-specialties-feb-2027-torrance-ca/) |
-| Providence | RN Resident - 7500 MH Multiple Specialties - Feb 2027 | Mission Viejo, CA | Icu, Ed, Med Surg, Telemetry, Step Down | $43.05–$65.87/hr | [Apply / Details](https://everynursejob.com/job/38104301-rn-resident-7500-mh-multiple-specialties-feb-2027-mission-viejo-ca/) |
-| Providence | RN Resident - 7510 SJMC Multiple Specialties - Feb 2027 | Fullerton, CA | Ed, Med Surg, Telemetry, Step Down, Oncology, Rehab | $43.05–$65.87/hr | [Apply / Details](https://everynursejob.com/job/38104299-rn-resident-7510-sjmc-multiple-specialties-feb-2027-fullerton-ca/) |
-| Providence | RN Resident - 7004 PCSTMC Multiple Specialties - Feb 2027 | Tarzana, CA | Ed, Med Surg, Step Down, L And D, Nicu | $55.78–$84.38/hr | [Apply / Details](https://everynursejob.com/job/38104298-rn-resident-7004-pcstmc-multiple-specialties-feb-2027-tarzana-ca/) |
-| Providence | RN Resident - 7001 PSJMC Multiple Specialties - Feb 2027 | Burbank, CA | Icu, Ed, Med Surg, Telemetry, Postpartum, Nicu, Oncology, Float Pool | $57.80–$87.29/hr | [Apply / Details](https://everynursejob.com/job/38104296-rn-resident-7001-psjmc-multiple-specialties-feb-2027-burbank-ca/) |
-| Providence | RN Resident - 7017 PLCMSP Multiple Specialties - Feb 2027 | CA | Icu, Ed, Med Surg, Telemetry, Or, Float Pool | $50.70–$75.20/hr | [Apply / Details](https://everynursejob.com/job/38104295-rn-resident-7017-plcmsp-multiple-specialties-feb-2027-ca/) |
+| St Mary'S Healthcare | RN Residency - Maternity Track . | Amsterdam, NY | Icu, Ed, Med Surg, L And D, Or, Pacu, Psych | $37.50–$38.50/hr | [Apply / Details](https://everynursejob.com/job/40347251-rn-residency-maternity-track-amsterdam-ny/) |
+| St Mary'S Healthcare | RN Residency - Maternity Track . | Amsterdam, NY | Icu, Ed, Med Surg, L And D, Or, Pacu, Psych | $37.50–$38.50/hr | [Apply / Details](https://everynursejob.com/job/40347250-rn-residency-maternity-track-amsterdam-ny/) |
+| Saratoga Hospital | Registered Nurse/Residency Program - Medical/Surgical/Orthopedics - D3 | Saratoga Springs, NY | Med Surg | $34–$55.81/hr | [Apply / Details](https://everynursejob.com/job/7526780-registered-nurse-residency-program-medical-surgical-orthopedics-d3-sarat/) |
+| Saratoga Hospital | Registered Nurse - Medical Surgical Telemetry | Saratoga Springs, NY | Med Surg, Telemetry | $36.86–$60.51/hr | [Apply / Details](https://everynursejob.com/job/7526775-registered-nurse-medical-surgical-telemetry-saratoga-springs-ny/) |
+| Fresenius Medical Care AG | New Graduate Registered Nurse | Albany, NY | Dialysis, Ambulatory Clinic | — | [Apply / Details](https://everynursejob.com/job/302078-new-graduate-registered-nurse-albany-ny/) |
+| Fresenius Medical Care AG | New Graduate Registered Nurse | Rochester, NY | Dialysis, Ambulatory Clinic | — | [Apply / Details](https://everynursejob.com/job/302077-new-graduate-registered-nurse-rochester-ny/) |
+| Cayuga Medical Center At Ithaca | Graduate Nurse Residency - 4 North Medical Days/Nights Flex | Ithaca, NY | Med Surg | $38.63–$47.18/hr | [Apply / Details](https://everynursejob.com/job/1947411-graduate-nurse-residency-4-north-medical-days-nights-flex-ithaca-ny/) |
+| Cayuga Medical Center At Ithaca | Graduate Nurse Residency - 4 North Full Time Days/Nights Flex | Ithaca, NY | — | $38.63–$47.18/hr | [Apply / Details](https://everynursejob.com/job/1947410-graduate-nurse-residency-4-north-full-time-days-nights-flex-ithaca-ny/) |
+| Geneva General Hospital | RN New Grad Residency Program February 2027 Med/Surg III North | Geneva, NY | Med Surg, Education | $41.93/hr | [Apply / Details](https://everynursejob.com/job/2662465-rn-new-grad-residency-program-february-2027-med-surg-iii-north-geneva-ny/) |
+| Arnot Ogden Medical Center | Graduate Nurse Residency Program 3B/3C Acute Inpatient-Day/Evening-Up to $35,000 Sign on bonus | NY | — | $43.70–$53.20/hr | [Apply / Details](https://everynursejob.com/job/1947466-graduate-nurse-residency-program-3b-3c-acute-inpatient-day-evening-up-to/) |
+| Glens Falls Hospital | Registered Nurse (RN) - Med-Surg Nurse Residency (September 2027) | Glens Falls, NY | Med Surg | $38–$43/hr | [Apply / Details](https://everynursejob.com/job/857558-registered-nurse-rn-med-surg-nurse-residency-september-2027-glens-falls/) |
+| St Mary'S Healthcare | RN Residency - Medical Surgical Track - 7a -7p | Amsterdam, NY | Med Surg | $37.50/hr | [Apply / Details](https://everynursejob.com/job/1035810-rn-residency-medical-surgical-track-7a-7p-amsterdam-ny/) |
+| Glens Falls Hospital | Registered Nurse (RN) - Med-Surg Nurse Residency (June 2027) | Glens Falls, NY | Med Surg | $38–$43/hr | [Apply / Details](https://everynursejob.com/job/857557-registered-nurse-rn-med-surg-nurse-residency-june-2027-glens-falls-ny/) |
+| St Mary'S Healthcare | RN Residency - Medical Surgical Track 7a-7p | Amsterdam, NY | Med Surg | $37.50/hr | [Apply / Details](https://everynursejob.com/job/1035809-rn-residency-medical-surgical-track-7a-7p-amsterdam-ny/) |
+| Glens Falls Hospital | Registered Nurse (RN) - Med-Surg Nurse Residency (July 2027) | Glens Falls, NY | Med Surg | $38–$43/hr | [Apply / Details](https://everynursejob.com/job/857556-registered-nurse-rn-med-surg-nurse-residency-july-2027-glens-falls-ny/) |
+| Catholic Health | Registered Nurse Residency - Emergency Department | Rockville Centre, NY | Ed | $56.39–$77.34/hr | [Apply / Details](https://everynursejob.com/job/606457-registered-nurse-residency-emergency-department-rockville-centre-ny/) |
+| Catholic Health | Registered Nurse Residency - Emergency Department | Rockville Centre, NY | Ed | $56.39–$77.34/hr | [Apply / Details](https://everynursejob.com/job/606456-registered-nurse-residency-emergency-department-rockville-centre-ny/) |
+| Saratoga Hospital | Registered Nurse/Residency Program - Medical/Surgical/Telemetry D1 | Saratoga Springs, NY | Med Surg, Telemetry, Dialysis | $36.86–$60.51/hr | [Apply / Details](https://everynursejob.com/job/38678015-registered-nurse-residency-program-medical-surgical-telemetry-d1-saratog/) |
+| Cayuga Medical Center At Ithaca | Graduate Nurse Residency - Surgical Short Stay Nights | Ithaca, NY | Med Surg | $38.63–$47.18/hr | [Apply / Details](https://everynursejob.com/job/1947592-graduate-nurse-residency-surgical-short-stay-nights-ithaca-ny/) |
+| Arnot Ogden Medical Center | Graduate Nurse Residency Program 3B/3C Acute Inpatient-Evening/Night-Up to $35,000 Sign on bonus | NY | Med Surg | $43.70–$53.20/hr | [Apply / Details](https://everynursejob.com/job/1947628-graduate-nurse-residency-program-3b-3c-acute-inpatient-evening-night-up/) |
+| St Mary'S Healthcare | RN Residency-Medical Surgical Track-7p-7a | Amsterdam, NY | Icu, Ed, Med Surg, L And D, Or, Pacu, Psych | $37.50–$38.50/hr | [Apply / Details](https://everynursejob.com/job/1035857-rn-residency-medical-surgical-track-7p-7a-amsterdam-ny/) |
+| United Health Services | Graduate Nurse, RN Transitional Residency Program | Johnson City, NY | — | $37–$55.50/hr | [Apply / Details](https://everynursejob.com/job/677312-graduate-nurse-rn-transitional-residency-program-johnson-city-ny/) |
+| St Mary'S Healthcare | RN Residency-Medical Surgical Track-3p-3a | Amsterdam, NY | Med Surg | $37.50–$38.50/hr | [Apply / Details](https://everynursejob.com/job/1035856-rn-residency-medical-surgical-track-3p-3a-amsterdam-ny/) |
+| St Mary'S Healthcare | RN Residency - Medical Surgical Track- 3a-3p | Amsterdam, NY | Med Surg | $37.50/hr | [Apply / Details](https://everynursejob.com/job/1035855-rn-residency-medical-surgical-track-3a-3p-amsterdam-ny/) |
+| Crouse Hospital | Registered Nurse - Emergency Department Nursing Academy | Syracuse, NY | Ed | $39.78–$51.50/hr | [Apply / Details](https://everynursejob.com/job/2378081-registered-nurse-emergency-department-nursing-academy-syracuse-ny/) |
 
-[See all 48 California residencies →](https://everynursejob.com/?job_type=internship_residency&state=CA)
+[See all 49 New York residencies →](https://everynursejob.com/?job_type=internship_residency&state=NY)
 
 ## All other states
 
-[New York](https://everynursejob.com/?job_type=internship_residency&state=NY) (47) · [Pennsylvania](https://everynursejob.com/?job_type=internship_residency&state=PA) (46) · [Illinois](https://everynursejob.com/?job_type=internship_residency&state=IL) (44) · [South Carolina](https://everynursejob.com/?job_type=internship_residency&state=SC) (41) · [Tennessee](https://everynursejob.com/?job_type=internship_residency&state=TN) (41) · [Maryland](https://everynursejob.com/?job_type=internship_residency&state=MD) (34) · [Wisconsin](https://everynursejob.com/?job_type=internship_residency&state=WI) (30) · [Arkansas](https://everynursejob.com/?job_type=internship_residency&state=AR) (23) · [Indiana](https://everynursejob.com/?job_type=internship_residency&state=IN) (23) · [Colorado](https://everynursejob.com/?job_type=internship_residency&state=CO) (20) · [Massachusetts](https://everynursejob.com/?job_type=internship_residency&state=MA) (20) · [Michigan](https://everynursejob.com/?job_type=internship_residency&state=MI) (19) · [Arizona](https://everynursejob.com/?job_type=internship_residency&state=AZ) (16) · [Nebraska](https://everynursejob.com/?job_type=internship_residency&state=NE) (16) · [Oklahoma](https://everynursejob.com/?job_type=internship_residency&state=OK) (16) · [Washington](https://everynursejob.com/?job_type=internship_residency&state=WA) (16) · [New Jersey](https://everynursejob.com/?job_type=internship_residency&state=NJ) (12) · [Kentucky](https://everynursejob.com/?job_type=internship_residency&state=KY) (11) · [Minnesota](https://everynursejob.com/?job_type=internship_residency&state=MN) (10) · [Vermont](https://everynursejob.com/?job_type=internship_residency&state=VT) (10) · [New Mexico](https://everynursejob.com/?job_type=internship_residency&state=NM) (9) · [Iowa](https://everynursejob.com/?job_type=internship_residency&state=IA) (8) · [Kansas](https://everynursejob.com/?job_type=internship_residency&state=KS) (8) · [Oregon](https://everynursejob.com/?job_type=internship_residency&state=OR) (7) · [West Virginia](https://everynursejob.com/?job_type=internship_residency&state=WV) (7) · [Alabama](https://everynursejob.com/?job_type=internship_residency&state=AL) (6) · [Idaho](https://everynursejob.com/?job_type=internship_residency&state=ID) (5) · [Montana](https://everynursejob.com/?job_type=internship_residency&state=MT) (5) · [New Hampshire](https://everynursejob.com/?job_type=internship_residency&state=NH) (5) · [Louisiana](https://everynursejob.com/?job_type=internship_residency&state=LA) (4) · [District of Columbia](https://everynursejob.com/?job_type=internship_residency&state=DC) (3) · [Rhode Island](https://everynursejob.com/?job_type=internship_residency&state=RI) (3) · [Wyoming](https://everynursejob.com/?job_type=internship_residency&state=WY) (3) · [Delaware](https://everynursejob.com/?job_type=internship_residency&state=DE) (2) · [North Dakota](https://everynursejob.com/?job_type=internship_residency&state=ND) (2) · [Maine](https://everynursejob.com/?job_type=internship_residency&state=ME) (1) · [Utah](https://everynursejob.com/?job_type=internship_residency&state=UT) (1)
+[California](https://everynursejob.com/?job_type=internship_residency&state=CA) (48) · [Pennsylvania](https://everynursejob.com/?job_type=internship_residency&state=PA) (47) · [Illinois](https://everynursejob.com/?job_type=internship_residency&state=IL) (43) · [South Carolina](https://everynursejob.com/?job_type=internship_residency&state=SC) (41) · [Tennessee](https://everynursejob.com/?job_type=internship_residency&state=TN) (40) · [Maryland](https://everynursejob.com/?job_type=internship_residency&state=MD) (30) · [Wisconsin](https://everynursejob.com/?job_type=internship_residency&state=WI) (30) · [Arkansas](https://everynursejob.com/?job_type=internship_residency&state=AR) (23) · [Indiana](https://everynursejob.com/?job_type=internship_residency&state=IN) (23) · [Massachusetts](https://everynursejob.com/?job_type=internship_residency&state=MA) (21) · [Colorado](https://everynursejob.com/?job_type=internship_residency&state=CO) (20) · [Michigan](https://everynursejob.com/?job_type=internship_residency&state=MI) (19) · [Arizona](https://everynursejob.com/?job_type=internship_residency&state=AZ) (16) · [Nebraska](https://everynursejob.com/?job_type=internship_residency&state=NE) (16) · [Washington](https://everynursejob.com/?job_type=internship_residency&state=WA) (16) · [Oklahoma](https://everynursejob.com/?job_type=internship_residency&state=OK) (15) · [New Jersey](https://everynursejob.com/?job_type=internship_residency&state=NJ) (12) · [Kentucky](https://everynursejob.com/?job_type=internship_residency&state=KY) (11) · [Minnesota](https://everynursejob.com/?job_type=internship_residency&state=MN) (10) · [Vermont](https://everynursejob.com/?job_type=internship_residency&state=VT) (10) · [New Mexico](https://everynursejob.com/?job_type=internship_residency&state=NM) (9) · [Iowa](https://everynursejob.com/?job_type=internship_residency&state=IA) (8) · [Kansas](https://everynursejob.com/?job_type=internship_residency&state=KS) (8) · [New Hampshire](https://everynursejob.com/?job_type=internship_residency&state=NH) (8) · [West Virginia](https://everynursejob.com/?job_type=internship_residency&state=WV) (7) · [Alabama](https://everynursejob.com/?job_type=internship_residency&state=AL) (6) · [Oregon](https://everynursejob.com/?job_type=internship_residency&state=OR) (6) · [Idaho](https://everynursejob.com/?job_type=internship_residency&state=ID) (5) · [Louisiana](https://everynursejob.com/?job_type=internship_residency&state=LA) (4) · [Montana](https://everynursejob.com/?job_type=internship_residency&state=MT) (4) · [District of Columbia](https://everynursejob.com/?job_type=internship_residency&state=DC) (3) · [Rhode Island](https://everynursejob.com/?job_type=internship_residency&state=RI) (3) · [Delaware](https://everynursejob.com/?job_type=internship_residency&state=DE) (2) · [North Dakota](https://everynursejob.com/?job_type=internship_residency&state=ND) (2) · [Wyoming](https://everynursejob.com/?job_type=internship_residency&state=WY) (2) · [Maine](https://everynursejob.com/?job_type=internship_residency&state=ME) (1) · [Utah](https://everynursejob.com/?job_type=internship_residency&state=UT) (1)
 
 ## More free tools for new grad nurses
 
